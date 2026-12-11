@@ -13,6 +13,7 @@
 | [0075-sort-colors](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0169-majority-element) |
 | [0204-count-primes](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0217-contains-duplicate) |
@@ -163,4 +164,8 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0509-fibonacci-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
