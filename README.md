@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0035-search-insert-position) |
@@ -41,6 +42,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Vanshika654/Landsight-_Ai/tree/master/0349-intersection-of-two-arrays) |
